@@ -1,37 +1,46 @@
-# Abhishek Vishwakarma
+# Abhishek Vishwakarma 👋
 
-Software engineer in Kolkata, India. I work on route optimization, medical image processing and web deployment, with a focus on cloud infrastructure and cybersecurity.
+Software engineer in Kolkata, India. I build software across **applied algorithms, medical image processing and web deployment**.
 
-[Portfolio](https://frostflameii-portfolio.pages.dev/) · [Interactive FHS playground](https://frostflameii-portfolio.pages.dev/#research) · [IEEE paper](https://ieeexplore.ieee.org/document/11071003/)
+[Portfolio](https://frostflameii-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
 
-## Featured work
+---
 
-### [A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem](https://doi.org/10.1109/OTCON65728.2025.11071003)
+## Featured projects
 
-I co-authored this OTCON 2025 paper on handling uncertainty in route optimization. We combined Harmony Search with triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method.
+- **[Fuzzy Harmony Search](https://frostflameii-portfolio.pages.dev/#research)** — Interactive route optimization playground. Move cities and compare search results against a baseline. Based on my co-authored [OTCON 2025 IEEE paper](https://doi.org/10.1109/OTCON65728.2025.11071003).
+- **Derm.AI** — Dermatological image analysis using hair removal and inpainting, U-Net lesion segmentation, and supervised contrastive learning for region classification.
 
-In the [playground](https://frostflameii-portfolio.pages.dev/#research), move cities, step through the search and compare the best route with a greedy baseline.
+## Previous work
 
-### Derm.AI
+- **[Tukri Handicrafts](https://tukrihandicrafts.in)** — Deployed the website on a custom domain, tuned Cloudflare performance and security settings, and integrated Google Search Console.
 
-Derm.AI processes dermatological images using automated hair removal and inpainting, U-Net for skin lesion segmentation, and Supervised Contrastive Learning to improve region classification.
+---
 
-### [Tukri Handicrafts](https://tukrihandicrafts.in)
+## Tech stack
 
-I deployed Tukri Handicrafts on a custom domain, tuned Cloudflare performance and security settings, and integrated Google Search Console.
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Java, C++ |
+| Data | SQL |
+| Systems & security | Linux, Kali Linux, networking fundamentals |
+| Web & deployment | Web development, Cloudflare |
 
-## Core skills
+## Focus areas
 
-Python · Java · C++ · Linux / Kali Linux · SQL · Networking Fundamentals & Security Principles · Web Development & Cloudflare
+- Route optimization and fuzzy logic
+- Medical image processing
+- Cloud infrastructure and cybersecurity
 
-## Education
+## Education & credentials
 
-B.Tech in Computer Science & Engineering (IoT and Cybersecurity including Blockchain Technology), Future Institute of Technology (MAKAUT) · 8.39 CGPA
+- **B.Tech, Computer Science & Engineering** — Future Institute of Technology (MAKAUT), 8.39 CGPA
+- **GATE 2026** — Qualified, Computer Science & Information Technology
+- **Google Cybersecurity Professional Certificate** — Completed all 9 courses
+- **GDG Cloud Kolkata** — Community participant
 
-## Credentials and community
+---
 
-- **GATE 2026 Qualified** — Computer Science & Information Technology
-- **Google Cybersecurity Professional Certificate** — Completed all 9 courses covering Python automation, Linux, SQL, networking, threat detection and risk management.
-- **GDG Cloud Kolkata** — Active developer community participant · Build with AI Kolkata 2026, Agentic Premier League, GDG Leads Assemble
+## Connect
 
-[LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [GitHub](https://github.com/frostflameii) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
+[Portfolio](https://frostflameii-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
