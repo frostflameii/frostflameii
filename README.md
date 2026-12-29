@@ -34,4 +34,4 @@ B.Tech in Computer Science & Engineering (IoT and Cybersecurity including Blockc
 - **Google Cybersecurity Professional Certificate** — Completed all 9 courses covering Python automation, Linux, SQL, networking, threat detection and risk management.
 - **GDG Cloud Kolkata** — Active developer community participant · Build with AI Kolkata 2026, Agentic Premier League, GDG Leads Assemble
 
-[GitHub](https://github.com/frostflameii) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [GitHub](https://github.com/frostflameii) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
