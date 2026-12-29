@@ -10,7 +10,7 @@ Software engineer in Kolkata, India. I work on route optimization, medical image
 
 I co-authored this OTCON 2025 paper on handling uncertainty in route optimization. We combined Harmony Search with triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method.
 
-In the [playground](https://frostflameii-portfolio.pages.dev/#research), move cities, step through the search and compare the best route with a greedy baseline. The demo uses a separate 27-rule Sugeno fuzzy controller inspired by the research.
+In the [playground](https://frostflameii-portfolio.pages.dev/#research), move cities, step through the search and compare the best route with a greedy baseline.
 
 ### Derm.AI
 
